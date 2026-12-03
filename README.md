@@ -1,4 +1,5 @@
 # Systém pro technickou správu
+Dokumentace výsledku typu R v projektu NAKI III - Systém pro technickou správu (DR-SW-01-2026). 
 
 Systém pro technickou správu (STS) je softwarový komplex tvořený komponentami implementovanými v jazycích C\#, Typescript a Python. 
 STS je tvoří dvě části \- Řídící modul a AI modul. Jejich účelem je zajišťovat a řídit procesy vedoucí ke zpřístupnění archivované    
@@ -25,14 +26,11 @@ pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provo
 * [Uživatelský manuál](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_uzivatelska_prirucka.pdf) 
 * [Protokol o testování STS](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_protokol_test.pdf) 
 * [Zdrojové soubory STS](https://github.com/iimcz/mas-asec/)
-
-## Licence
-
-Licence projektu je uvedená zde: [Licence](https://raw.githubusercontent.com/iimcz/technical-management-system/master/LICENSE)
+* [Licence](https://github.com/iimcz/technical-management-system/blob/main/LICENCE)
 
 
 # Technical management system
-Documentation and result repository for Technical Management System (NAKI3)
+Documentation of the result type R in the NAKI III project - System for Technical Management (DR-SW-01-2026).
 
 The Technical Management System (STS) is a software complex consisting of components implemented in the C\#, Typescript and Python languages.
 STS consists of two parts \- the Control Module and the AI ​​Module. Their purpose is to ensure and manage the processes leading to the access of the archived
