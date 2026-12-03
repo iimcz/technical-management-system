@@ -13,7 +13,7 @@ Jednou z těchto součástí je archivační systém Archivematica, který je vy
 dlouhodobou ochranu digitálního obsahu.  Dále STS spolupracuje s katalogem založeným na systému CollectiveAccess 
 a s Emulačním a prezentačním centrem (jiným výstupem projektu). Architektura STS je podrobněji popsána v dokumentaci.
 
-[Koncept](Images/STS.png)
+![Koncept](Images/STS.png)
 
 Tento repozitář obsahuje dokumentaci popisující architekturu a řešení Systému pro technickou správu vytvořeného 
 pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provoz v rámci infrastruktury paměťových institucí.
