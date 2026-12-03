@@ -21,13 +21,12 @@ pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provo
 
 ## Odkazy na zdrojové kódy a další informace související s STS 
 
-* [Dokumentace STS](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_dokumentace.pdf) 
-* [Dokumentace zdrojových kódů](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_refdoc.pdf) 
-* [Uživatelský manuál](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_uzivatelska_prirucka.pdf) 
-* [Protokol o testování STS](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_protokol_test.pdf) 
+* [Dokumentace STS](https://github.com/iimcz/technical-management-system/blob/main/MAS_dokumentace.pdf) 
+* [Dokumentace zdrojových kódů](https://github.com/iimcz/technical-management-system/blob/main/MAS_refdoc.pdf) 
+* [Uživatelský manuál](https://github.com/iimcz/technical-management-system/blob/main/MAS_uzivatelska_prirucka.pdf) 
+* [Protokol o testování STS](https://github.com/iimcz/technical-management-system/blob/main/MAS_protokol_test.pdf) 
 * [Zdrojové soubory STS](https://github.com/iimcz/mas-asec/)
 * [Licence](https://github.com/iimcz/technical-management-system/blob/main/LICENCE)
-
 
 # Technical management system
 Documentation of the result type R in the NAKI III project - System for Technical Management (DR-SW-01-2026).
