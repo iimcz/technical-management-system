@@ -21,22 +21,14 @@ pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provo
 ## Odkazy na zdrojové kódy a další informace související s STS 
 
 * [Dokumentace STS](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_dokumentace.pdf) 
-(https\://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS\_dokumentace.pdf)  
 * [Dokumentace zdrojových kódů](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_refdoc.pdf) 
-(https\://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS\_refdoc.pdf)  
 * [Uživatelský manuál](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_uzivatelska_prirucka.pdf) 
-(https\://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS\_uzivatelska\_prirucka.pdf)  
 * [Protokol o testování STS](https://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS_protokol_test.pdf) 
-(https\://raw.githubusercontent.com/iimcz/technical-management-system/master/MAS\_protokol\_test.pdf)  
-* [Zdrojové soubory STS](https://github.com/iimcz/mas-asec/) (https\://github.com/iimcz/mas-asec/)  
-* [Zdrojové soubory modulu uživatelského rozhraní MAS GUI](https://github.com/iimcz/mas-ui/) 
-OA(https\://github.com/iimcz/mas-ui/)
+* [Zdrojové soubory STS](https://github.com/iimcz/mas-asec/)
 
 ## Licence
 
-Licence projektu je uvedená zde: [Licence](https://raw.githubusercontent.com/iimcz/technical-management-system/master/LICENSE) 
-(https\://raw.githubusercontent.com/iimcz/technical-management-system/master/LICENSE)
-README.md lines 1-38/38 (END)
+Licence projektu je uvedená zde: [Licence](https://raw.githubusercontent.com/iimcz/technical-management-system/master/LICENSE)
 
 
 # Technical management system
