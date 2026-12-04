@@ -28,6 +28,13 @@ pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provo
 * [Zdrojové soubory STS](https://github.com/iimcz/mas-asec/)
 * [Licence](https://github.com/iimcz/technical-management-system/blob/main/LICENCE)
 
+
+# Dokumentace k ostatním částem ekosystému
+
+* [Dokumentace EPC](https://github.com/iimcz/emulation-presentation-center)
+* [Multisystémová akviziční stanice (Dokumentace)](https://github.com/iimcz/mas-firmware)
+
+
 # Technical management system
 Documentation of the result type R in the NAKI III project - System for Technical Management (DR-SW-01-2026).
 
