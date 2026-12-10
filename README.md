@@ -24,7 +24,7 @@ pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provo
 * [Dokumentace STS](https://raw.githubusercontent.com/iimcz/technical-management-system/main/STS_DR-SW-01-2026_dokumentace.pdf) 
 * [Uživatelský manuál](https://raw.githubusercontent.com/iimcz/technical-management-system/main/STS_DR-SW-01-2026_udokumentace.pdf) 
 * [Protokol o testování STS](https://raw.githubusercontent.com/iimcz/technical-management-system/main/STS_PTF-DR-SW-01-2026.pdf) 
-* [Zdrojové soubory STS](https://github.com/iimcz/technical-management-system/)
+* Zdrojové soubory STS: [Backend - repozitář](https://github.com/iimcz/tms-backend), [Frontend - repozitář](https://github.com/iimcz/tms-ui)
 * [Dokumentace zdrojových kódů](https://github.com/iimcz/technical-management-system/blob/main/STS_DR-SW-01-2026_refdoc.pdf) 
 * [Licence](https://github.com/iimcz/technical-management-system/blob/main/LICENCE)
 
