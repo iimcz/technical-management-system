@@ -34,6 +34,8 @@ pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provo
 * [Emulační a prezentační centrum (EPC) - repozitář](https://github.com/iimcz/emulation-presentation-center)
 * [Multisystémová akviziční stanice (MAS) - repozitář](https://github.com/iimcz/mas-firmware)
 
+------
+------
 
 # Technical management system
 Documentation of the result type R in the NAKI III project - System for Technical Management (DR-SW-01-2026).
