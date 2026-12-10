@@ -31,8 +31,8 @@ pro dlouhodobou  ochranu počítačových her. Systém je zamýšlený pro provo
 
 # Dokumentace k ostatním částem ekosystému
 
-* [Emulační a prezentační centrum (EPC) - dokumentace](https://github.com/iimcz/emulation-presentation-center)
-* [Multisystémová akviziční stanice (MAS) - dokumentace](https://github.com/iimcz/mas-firmware)
+* [Emulační a prezentační centrum (EPC) - repozitář](https://github.com/iimcz/emulation-presentation-center)
+* [Multisystémová akviziční stanice (MAS) - repozitář](https://github.com/iimcz/mas-firmware)
 
 
 # Technical management system
